@@ -67,3 +67,5 @@ Please cite our papers if you use our idea or code:
   year={2026}
 }
 ```
+# License
+This project is licensed under the [Apache License 2.0](LICENSE).
