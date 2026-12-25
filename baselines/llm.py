@@ -1,7 +1,7 @@
 import json
 import logging
 
-from langchain_openai import ChatOpenAI
+from llm_utils import make_llm
 from prompts import QA_PROMPT
 
 logger = logging.getLogger(__name__)
@@ -20,7 +20,7 @@ class LLMBaseline:
     """Direct LLM answering — no retrieval, no search."""
 
     def __init__(self, model: str = "gpt-4o", temperature: float = 0.0):
-        self.llm = ChatOpenAI(model=model, temperature=temperature)
+        self.llm = make_llm(model, temperature)
 
     def run(
         self,

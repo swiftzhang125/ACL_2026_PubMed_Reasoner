@@ -40,12 +40,12 @@ SELF_REFLECTION_PROMPT = ChatPromptTemplate.from_messages([
         "Search History (if any):\n{search_history}\n\n"
         "Output:\n"
         "Return the answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "query": "The final PubMed query string as a single string.",\n'
         '  "rationale": "A brief explanation describing the identified concept '
         'gaps and how the revised query addresses these gaps while following '
         'the query construction rules."\n'
-        "}\n"
+        "}}\n"
         "Do not add any explanation or additional text outside the JSON."
     )),
 ])

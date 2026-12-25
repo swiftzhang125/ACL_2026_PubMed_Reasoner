@@ -25,21 +25,21 @@ PAIRWISE_JUDGE_PROMPT = ChatPromptTemplate.from_messages([
         "- Provide an overall verdict based on reasoning quality: \"A\", \"B\", or \"tie\".\n"
         "- Do not mention model names or speculate on sources.\n"
         "- Output strictly valid JSON matching this schema (and nothing else):\n"
-        "{\n"
-        '  "Answer A": {\n'
-        '    "Reasoning Soundness": {"score": 0, "justification": ""},\n'
-        '    "Evidence Grounding": {"score": 0, "justification": ""},\n'
-        '    "Clinical Relevance": {"score": 0, "justification": ""},\n'
-        '    "Trustworthiness": {"score": 0, "justification": ""}\n'
-        "  },\n"
-        '  "Answer B": {\n'
-        '    "Reasoning Soundness": {"score": 0, "justification": ""},\n'
-        '    "Evidence Grounding": {"score": 0, "justification": ""},\n'
-        '    "Clinical Relevance": {"score": 0, "justification": ""},\n'
-        '    "Trustworthiness": {"score": 0, "justification": ""}\n'
-        "  },\n"
+        "{{\n"
+        '  "Answer A": {{\n'
+        '    "Reasoning Soundness": {{"score": 0, "justification": ""}},\n'
+        '    "Evidence Grounding": {{"score": 0, "justification": ""}},\n'
+        '    "Clinical Relevance": {{"score": 0, "justification": ""}},\n'
+        '    "Trustworthiness": {{"score": 0, "justification": ""}}\n'
+        "  }},\n"
+        '  "Answer B": {{\n'
+        '    "Reasoning Soundness": {{"score": 0, "justification": ""}},\n'
+        '    "Evidence Grounding": {{"score": 0, "justification": ""}},\n'
+        '    "Clinical Relevance": {{"score": 0, "justification": ""}},\n'
+        '    "Trustworthiness": {{"score": 0, "justification": ""}}\n'
+        "  }},\n"
         '  "verdict": "A or B or tie"\n'
-        "}"
+        "}}"
     )),
 ])
 
@@ -65,11 +65,11 @@ LIKERT_JUDGE_PROMPT = ChatPromptTemplate.from_messages([
         "- Assign a numeric score (1-5) for each dimension.\n"
         "- Give a brief justification (less than 2 sentences) for each score.\n"
         "- Output strictly valid JSON matching this schema (and nothing else):\n"
-        "{\n"
-        '  "Reasoning Soundness": {"score": 0, "justification": ""},\n'
-        '  "Evidence Grounding": {"score": 0, "justification": ""},\n'
-        '  "Clinical Relevance": {"score": 0, "justification": ""},\n'
-        '  "Trustworthiness": {"score": 0, "justification": ""}\n'
-        "}"
+        "{{\n"
+        '  "Reasoning Soundness": {{"score": 0, "justification": ""}},\n'
+        '  "Evidence Grounding": {{"score": 0, "justification": ""}},\n'
+        '  "Clinical Relevance": {{"score": 0, "justification": ""}},\n'
+        '  "Trustworthiness": {{"score": 0, "justification": ""}}\n'
+        "}}"
     )),
 ])
