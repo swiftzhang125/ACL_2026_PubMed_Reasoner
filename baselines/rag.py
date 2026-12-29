@@ -1,7 +1,7 @@
 import json
 import logging
 
-from langchain_openai import ChatOpenAI
+from llm_utils import make_llm
 from prompts import QA_PROMPT, QUERY_GENERATION_PROMPT, SUMMARY_PROMPT
 from pubmed_client import PubMedClient
 
@@ -27,7 +27,7 @@ class RAGBaseline:
         max_articles: int = 20,
         pubmed_api_key: str | None = None,
     ):
-        self.llm = ChatOpenAI(model=model, temperature=temperature)
+        self.llm = make_llm(model, temperature)
         self.pubmed = PubMedClient(api_key=pubmed_api_key)
         self.max_articles = max_articles
 

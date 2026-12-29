@@ -84,11 +84,13 @@ class PubMedClient:
             abstract_parts = art.findall(".//AbstractText")
 
             pmid = pmid_elem.text if pmid_elem is not None and pmid_elem.text else ""
-            title = title_elem.text if title_elem is not None and title_elem.text else ""
+            # Use itertext(): `.text` stops at the first inline child tag (<i>, <sup>, <sub>, ...),
+            # which truncates titles/abstracts that italicize e.g. species or gene names.
+            title = "".join(title_elem.itertext()).strip() if title_elem is not None else ""
 
             abstract = " ".join(
-                part.text for part in abstract_parts if part.text
-            )
+                "".join(part.itertext()).strip() for part in abstract_parts
+            ).strip()
 
             articles.append(Article(pmid=pmid, title=title, abstract=abstract))
 

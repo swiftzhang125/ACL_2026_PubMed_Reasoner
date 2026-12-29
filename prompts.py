@@ -30,11 +30,11 @@ QUERY_GENERATION_PROMPT = ChatPromptTemplate.from_messages([
         "Additional Context (if any):\n{context}\n\n"
         "Output:\n"
         "Return the answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "query": "The final PubMed query string as a single string.",\n'
         '  "rationale": "A brief explanation of term selection, field tags, ordering, '
         'use of AND, and how the context was incorporated."\n'
-        "}\n\n"
+        "}}\n\n"
         "Do not add any explanation or additional text outside the JSON."
     )),
 ])
@@ -75,23 +75,23 @@ SELF_CRITIC_PROMPT = ChatPromptTemplate.from_messages([
     )),
     ("human", (
         "Natural Language Question:\n{natural_language_question}\n\n"
-        "Additional Context (if any):\n{search_note}\n\n"
+        "Additional Context (if any):\n{search_meta}\n\n"
         "Search History (if any):\n{search_history}\n\n"
         "Output:\n"
         "Return the answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "query": "The final PubMed query string as a single string.",\n'
         '  "rationale": "A brief explanation of term selection, field tags, ordering, '
         'use of logical operators, and how the context and feedback were incorporated.",\n'
-        '  "feedback": {\n'
+        '  "feedback": {{\n'
         '    "coverage": 0,\n'
         '    "coverage_suggestion": "Suggested improvements",\n'
         '    "alignment": 0,\n'
         '    "alignment_suggestion": "Suggested improvements",\n'
         '    "redundancy": 0,\n'
         '    "redundancy_suggestion": "Suggested improvements"\n'
-        "  }\n"
-        "}\n\n"
+        "  }}\n"
+        "}}\n\n"
         "Do not add any explanation or additional text outside the JSON."
     )),
 ])
@@ -113,11 +113,11 @@ COARSE_FILTER_PROMPT = ChatPromptTemplate.from_messages([
         "Articles:\n{articles_str}\n\n"
         "Output:\n"
         "Return your answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "decisions": [\n'
-        '    {"pmid": "...", "keep": true, "rationale": "..."}\n'
+        '    {{"pmid": "...", "keep": true, "rationale": "..."}}\n'
         "  ]\n"
-        "}\n"
+        "}}\n"
         "Do not include any explanation or text outside the JSON."
     )),
 ])
@@ -135,11 +135,11 @@ EVIDENCE_EXTRACTION_PROMPT = ChatPromptTemplate.from_messages([
         "Abstract: {abstract}\n\n"
         "Output:\n"
         "Return your answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "evidence": "The extracted evidence passage that addresses the question.",\n'
         '  "aligned": true,\n'
         '  "rationale": "Why this evidence is or is not aligned with the question."\n'
-        "}\n"
+        "}}\n"
         "Do not include any explanation or text outside the JSON."
     )),
 ])
@@ -157,12 +157,12 @@ REFLECTIVE_SUFFICIENCY_PROMPT = ChatPromptTemplate.from_messages([
         "Additional Context (if any):\n{context}\n\n"
         "Output:\n"
         "Return your answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "is_sufficient": true,\n'
         '  "rationale": "Concise explanation of why the information is sufficient '
         'or insufficient.",\n'
         '  "needed_pmids": ["PMID1", "PMID2"]\n'
-        "}\n"
+        "}}\n"
         "Do not include any explanation or text outside the JSON."
     )),
 ])
@@ -188,9 +188,9 @@ SUMMARY_PROMPT = ChatPromptTemplate.from_messages([
         "Raw Sources:\n{raw_sources}\n\n"
         "Output:\n"
         "Return the answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "verified_sources": "The final rewritten paragraph as a single string."\n'
-        "}\n"
+        "}}\n"
         "Do not add any explanation or additional text outside the JSON."
     )),
 ])
@@ -211,10 +211,10 @@ QA_PROMPT = ChatPromptTemplate.from_messages([
         "Sources:\n{sources}\n\n"
         "Output:\n"
         "Return the answer strictly as JSON following this schema:\n"
-        "{\n"
+        "{{\n"
         '  "answer": "Your answer according to the task instruction.",\n'
         '  "rationale": "A clear explanation of how you arrived at the answer."\n'
-        "}\n"
+        "}}\n"
         "Do not add any explanation or additional text outside the JSON."
     )),
 ])

@@ -39,6 +39,12 @@ def main():
     )
 
     parser.add_argument(
+        "--reasoning-effort",
+        default=None,
+        help="Reasoning effort for reasoning models (e.g., gpt-5/gpt-6/o-series); ignored otherwise",
+    )
+
+    parser.add_argument(
         "--max-iterations",
         type=int,
         default=3,
@@ -83,6 +89,7 @@ def main():
 
     reasoner = PubMedReasoner(
         model=args.model,
+        reasoning_effort=args.reasoning_effort,
         max_self_critic_iterations=args.max_iterations,
         max_articles=args.max_articles,
         batch_size=args.batch_size,

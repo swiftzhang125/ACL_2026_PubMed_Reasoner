@@ -5,7 +5,7 @@ PubMed Reasoner: 3-stage biomedical QA agent implementing the paper's pipeline.
 import json
 import logging
 
-from langchain_openai import ChatOpenAI
+from llm_utils import make_llm
 
 from prompts import (
     COARSE_FILTER_PROMPT,
@@ -42,8 +42,9 @@ class PubMedReasoner:
         max_articles: int = 20,
         batch_size: int = 5,
         pubmed_api_key: str | None = None,
+        reasoning_effort: str | None = None,
     ):
-        self.llm = ChatOpenAI(model=model, temperature=temperature)
+        self.llm = make_llm(model, temperature, reasoning_effort)
         self.pubmed = PubMedClient(api_key=pubmed_api_key)
 
         self.max_self_critic_iterations = max_self_critic_iterations

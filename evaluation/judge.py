@@ -4,7 +4,7 @@ import random
 from dataclasses import dataclass
 from typing import List, Dict
 
-from langchain_openai import ChatOpenAI
+from llm_utils import make_llm
 from evaluation.prompts import LIKERT_JUDGE_PROMPT, PAIRWISE_JUDGE_PROMPT
 
 logger = logging.getLogger(__name__)
@@ -58,7 +58,7 @@ class Judge:
             temperature: Sampling temperature.
             randomize_order: If True, swap A/B to reduce positional bias.
         """
-        self.llm = ChatOpenAI(model=model, temperature=temperature)
+        self.llm = make_llm(model, temperature)
         self.randomize_order = randomize_order
 
     def pairwise(

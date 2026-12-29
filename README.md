@@ -29,6 +29,7 @@ This project implements a multi-stage reasoning pipeline for biomedical question
 ```text
 pubmed/
 ├── pubmed_reasoner.py   # Main agent with all 3 stages
+├── llm_utils.py         # Chat-model construction (temperature vs. reasoning effort)
 ├── pubmed_client.py     # PubMed E-utilities API wrapper
 ├── prompts.py           # All prompt templates
 ├── requirements.txt     # Dependencies
@@ -54,6 +55,9 @@ export OPENAI_API_KEY="your_key_here"
 python main.py "Do leukotrienes play a key role in asthma?" \
   --task "Answer yes/no with justification" -v
 ```
+
+For OpenAI reasoning models (o-series, GPT-5/GPT-6 families), which accept only the default temperature, pass a
+reasoning effort instead, e.g. `--model gpt-6-luna --reasoning-effort low`.
 
 
 # Publication

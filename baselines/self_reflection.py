@@ -1,7 +1,7 @@
 import json
 import logging
 
-from langchain_openai import ChatOpenAI
+from llm_utils import make_llm
 from baselines.prompts import SELF_REFLECTION_PROMPT
 from prompts import QA_PROMPT, QUERY_GENERATION_PROMPT, SUMMARY_PROMPT
 from pubmed_client import Article, PubMedClient
@@ -30,11 +30,8 @@ class SelfReflectionAgent:
         max_articles: int = 20,
         pubmed_api_key: str | None = None,
     ):
-        self.llm = ChatOpenAI(model=model, temperature=temperature)
-        self.reflection_llm = ChatOpenAI(
-            model=model,
-            temperature=reflection_temperature,
-        )
+        self.llm = make_llm(model, temperature)
+        self.reflection_llm = make_llm(model, reflection_temperature)
         self.pubmed = PubMedClient(api_key=pubmed_api_key)
         self.max_reflection_iterations = max_reflection_iterations
         self.max_articles = max_articles
