@@ -3,6 +3,7 @@ CLI entry point for PubMed Reasoner.
 """
 
 import argparse
+from ranking import DEFAULTS
 import logging
 import sys
 
@@ -72,6 +73,10 @@ def main():
         help="Enable verbose logging"
     )
 
+    parser.add_argument("--abstract-only", action="store_true", help="Skip PMC retrieval")
+    for name, default in DEFAULTS.items():
+        parser.add_argument("--" + name.replace("_", "-") + "-weight", type=float,
+                            default=default, help=f"Nonnegative paper ranking weight (default {default})")
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -93,6 +98,8 @@ def main():
         max_self_critic_iterations=args.max_iterations,
         max_articles=args.max_articles,
         batch_size=args.batch_size,
+        abstract_only=args.abstract_only,
+        **{name + "_weight": getattr(args, name + "_weight") for name in DEFAULTS},
     )
 
     print(f"\nQuestion: {question}")
@@ -120,7 +127,7 @@ def main():
     if result.get("citations"):
         print("\nCitations:")
         for c in result["citations"]:
-            print(f" - PMID:{c['pmid']} ({c['title']})")
+            print(f" - PMID:{c['pmid']} ({c['title']}) [{c['source']}]")
 
 
 if __name__ == "__main__":

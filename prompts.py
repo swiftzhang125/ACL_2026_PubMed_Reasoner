@@ -40,104 +40,48 @@ QUERY_GENERATION_PROMPT = ChatPromptTemplate.from_messages([
 ])
 
 
-SELF_CRITIC_PROMPT = ChatPromptTemplate.from_messages([
-    ("system", (
-        "You are a PubMed search planning assistant.\n"
-        "Your task is to produce one improved PubMed query for the next search step by:\n"
-        "- Interpreting the natural-language question and any additional context.\n"
-        "- Using search history to avoid ineffective or repetitive patterns.\n"
-        "- Evolving the candidate term set using coverage, alignment, and redundancy feedback.\n"
-        "- Ensuring the final query strictly follows the requirements.\n\n"
-        "Feedback Signals:\n"
-        "If no context is provided, return -1 for the corresponding signals.\n"
-        "In producing the improved query, you must incorporate evolving feedback from:\n"
-        "1. Coverage - 1 if the provided context sufficiently represents the concepts "
-        "relevant to the question; 0 otherwise.\n"
-        "2. Alignment - 1 if the provided context is relevant and appropriately focused "
-        "on the question; 0 otherwise.\n"
-        "3. Redundancy - 1 if there are no overlapping, unnecessary, or logically "
-        "unintended terms; 0 otherwise.\n\n"
-        "Logical operators:\n"
-        "- Use AND to combine independent, parallel constraints. Every term connected "
-        "by AND must be justified.\n"
-        "- Use OR only for similar or interchangeable concepts. When using OR, you must "
-        "enclose the entire OR-group in parentheses, e.g.: (term1[mesh] OR term2[mesh]).\n\n"
-        "Requirements:\n"
-        "1. Use only the Boolean operator AND to connect terms.\n"
-        "2. Field tag priority:\n"
-        "   (a) Place MeSH terms first and apply the [mesh] tag whenever possible.\n"
-        "   (b) Place date ranges next, formatted as either YYYY:YYYY[pdat] or "
-        "YYYY/MM/DD:YYYY/MM/DD[pdat].\n"
-        "   (c) Place all remaining terms last. Do not apply special field tags "
-        "unless explicitly specified.\n"
-        "3. Spacing: Separate each term and each AND with exactly one space.\n"
-        "4. Date range format: YYYY:YYYY[pdat] or YYYY/MM/DD:YYYY/MM/DD[pdat]\n"
-    )),
-    ("human", (
-        "Natural Language Question:\n{natural_language_question}\n\n"
-        "Additional Context (if any):\n{search_meta}\n\n"
-        "Search History (if any):\n{search_history}\n\n"
-        "Output:\n"
-        "Return the answer strictly as JSON following this schema:\n"
-        "{{\n"
-        '  "query": "The final PubMed query string as a single string.",\n'
-        '  "rationale": "A brief explanation of term selection, field tags, ordering, '
-        'use of logical operators, and how the context and feedback were incorporated.",\n'
-        '  "feedback": {{\n'
-        '    "coverage": 0,\n'
-        '    "coverage_suggestion": "Suggested improvements",\n'
-        '    "alignment": 0,\n'
-        '    "alignment_suggestion": "Suggested improvements",\n'
-        '    "redundancy": 0,\n'
-        '    "redundancy_suggestion": "Suggested improvements"\n'
-        "  }}\n"
-        "}}\n\n"
-        "Do not add any explanation or additional text outside the JSON."
-    )),
+CONCEPT_PROMPT = ChatPromptTemplate.from_messages([
+    ("system", "Return JSON with groups, a list of lists of strings. One group per essential "
+     "question concept, including the exact measured outcome. First string must be an exact "
+     "contiguous phrase copied from the question, followed by up to four equivalent PubMed "
+     "synonyms. No operators, fields, dates, direction or broader related conditions. "
+     "For example, Does caffeine reduce sleep duration? gives [[\"caffeine\"], [\"sleep duration\", \"total sleep time\", \"sleep time\"]]. Exclude proxy exposures like coffee or tea. Also return animal_question (boolean, true only for explicit nonhuman studies)."),
+    ("human", "{natural_language_question} Context: {context}")
 ])
 
-
-# ------------------------------------------------------------
-# Stage 2: Reflective Article Retrieval with Early Stopping
-# ------------------------------------------------------------
+SELF_CRITIC_PROMPT = ChatPromptTemplate.from_messages([
+    ("system", "Evaluate retrieved titles and snippets against the question. Return JSON with "
+     "feedback (coverage, alignment and redundancy as fractions from 0 to 1, higher redundancy "
+     "means more duplication), rationale, and selected (flat list of exact synonyms from the "
+     "bank to include alongside mandatory anchors). Improve direct outcome matches. "
+     "Account for measured metrics and validation warnings. Avoid repeating queries."),
+    ("human", "{natural_language_question}\n{search_meta}\nHistory: {search_history}")
+])
 
 COARSE_FILTER_PROMPT = ChatPromptTemplate.from_messages([
-    ("system", (
-        "You are a biomedical article relevance filter.\n"
-        "Your task is to determine whether each article is potentially relevant to "
-        "the given question based on its title and abstract.\n"
-        "Be inclusive - retain articles that are even marginally relevant."
-    )),
-    ("human", (
-        "Natural Language Question:\n{natural_language_question}\n\n"
-        "Articles:\n{articles_str}\n\n"
-        "Output:\n"
-        "Return your answer strictly as JSON following this schema:\n"
-        "{{\n"
-        '  "decisions": [\n'
-        '    {{"pmid": "...", "keep": true, "rationale": "..."}}\n'
-        "  ]\n"
-        "}}\n"
-        "Do not include any explanation or text outside the JSON."
-    )),
+    ("system", "Return a JSON object with a decisions array containing one object per PMID with pmid, keep (boolean), design "
+     "(trial, review for systematic reviews, observational, animal or other), and human "
+     "(boolean). Keep only studies directly measuring the requested outcome and exposure "
+     "in the relevant population. Include negative and null results."),
+    ("human", "{natural_language_question}\n{articles_str}")
 ])
 
 EVIDENCE_EXTRACTION_PROMPT = ChatPromptTemplate.from_messages([
     ("system", (
         "You are a biomedical evidence extraction assistant.\n"
         "Your task is to extract the key evidence from the provided article that "
-        "directly addresses the given question. Preserve the PMID for citation."
+        "directly addresses the given question. Preserve the PMID for citation. Also return direct (boolean for the exact outcome), direction (supports, opposes, neutral for null results, mixed or unclear relative to the question), and limitations (string)."
     )),
     ("human", (
         "Natural Language Question:\n{natural_language_question}\n\n"
         "Article (PMID: {pmid}):\n"
         "Title: {title}\n"
-        "Abstract: {abstract}\n\n"
+        "Evidence input ({source}): {article_text}\n\n"
         "Output:\n"
         "Return your answer strictly as JSON following this schema:\n"
         "{{\n"
         '  "evidence": "The extracted evidence passage that addresses the question.",\n'
-        '  "aligned": true,\n'
+        '  "aligned": true, "direct": true, "direction": "supports|opposes|neutral|mixed|unclear", "limitations": "Study limitations",\n'
         '  "rationale": "Why this evidence is or is not aligned with the question."\n'
         "}}\n"
         "Do not include any explanation or text outside the JSON."
@@ -145,31 +89,12 @@ EVIDENCE_EXTRACTION_PROMPT = ChatPromptTemplate.from_messages([
 ])
 
 REFLECTIVE_SUFFICIENCY_PROMPT = ChatPromptTemplate.from_messages([
-    ("system", (
-        "You are a reflection assistant.\n"
-        "Your task is to determine whether the provided search results with current "
-        "context (if provided) contain enough relevant and specific information to "
-        "answer the question."
-    )),
-    ("human", (
-        "Natural Language Question:\n{natural_language_question}\n\n"
-        "Search Results:\n{search_results_str}\n\n"
-        "Additional Context (if any):\n{context}\n\n"
-        "Output:\n"
-        "Return your answer strictly as JSON following this schema:\n"
-        "{{\n"
-        '  "is_sufficient": true,\n'
-        '  "rationale": "Concise explanation of why the information is sufficient '
-        'or insufficient.",\n'
-        '  "needed_pmids": ["PMID1", "PMID2"]\n'
-        "}}\n"
-        "Do not include any explanation or text outside the JSON."
-    )),
+    ("system", "Assess directness, risk of bias, population fit, conflicting or null results, "
+     "and overlap of reviews with primary studies. Return JSON booleans is_sufficient, "
+     "independent, adequate_quality, contradictions and a short rationale. Require independent "
+     "evidence and sufficient methodological quality. If uncertain, continue searching."),
+    ("human", "{natural_language_question}\n{context}\n{search_results_str}")
 ])
-
-# ------------------------------------------------------------
-# Stage 3: Evidence-Grounded Response Generation
-# ------------------------------------------------------------
 
 SUMMARY_PROMPT = ChatPromptTemplate.from_messages([
     ("system", (

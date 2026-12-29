@@ -3,3 +3,15 @@ __pycache__/
 .env
 *.env
 .venv/
+
+.tools/
+.env.*
+.envrc
+venv/
+env/
+.conda/
+.direnv/
+.DS_Store
+*.pem
+*.key
+case_studies/caffeine/local_runs/

@@ -1,0 +1,448 @@
+{
+  "question": "Does caffeine reduce sleep duration?",
+  "events": [
+    {
+      "_generate_initial_query": {
+        "groups": [
+          [
+            "caffeine"
+          ],
+          [
+            "sleep duration",
+            "total sleep time",
+            "sleep time"
+          ]
+        ],
+        "animal_question": false
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])",
+        "articles": [
+          {
+            "pmid": "34610163",
+            "title": "Sleep quality: An evolutionary concept analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "28211649",
+            "title": "Insufficient sleep in adolescents: causes and consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "29422383",
+            "title": "Inadequate sleep and muscle strength: Implications for resistance training.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "37767430",
+            "title": "Consumption of energy drinks and their effects on sleep quality among medical students.",
+            "pmcid": "PMC10521823"
+          },
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "38029597",
+            "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+            "pmcid": ""
+          },
+          {
+            "pmid": "30707852",
+            "title": "GABA and l-theanine mixture decreases sleep latency and improves NREM sleep.",
+            "pmcid": "PMC6366437"
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31202686",
+            "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "42588110",
+            "title": "Beverage-Derived Caffeine Intake, Sleep Duration, and Mental Health Among Korean Adults: A Cross-Sectional Analysis of KNHANES 2021-2024.",
+            "pmcid": "PMC13468444"
+          },
+          {
+            "pmid": "15854855",
+            "title": "Sleep duration and caffeine consumption in a French middle-aged working population.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31386152",
+            "title": "Evening intake of alcohol, caffeine, and nicotine: night-to-night associations with sleep duration and continuity among African Americans in the Jackson Heart Sleep Study.",
+            "pmcid": "PMC6802565"
+          },
+          {
+            "pmid": "34942284",
+            "title": "Associations between sleep duration and Mediterranean diet score in Costa Rican adults.",
+            "pmcid": "PMC8761173"
+          },
+          {
+            "pmid": "31843807",
+            "title": "Nightly sleep duration, fragmentation, and quality and daily risk of migraine.",
+            "pmcid": "PMC7080287"
+          },
+          {
+            "pmid": "28892550",
+            "title": "Adolescent Sleepiness: Causes and Consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "38676282",
+            "title": "Caffeine and Sleep in Preventing Post-spinal Headache: Which One is More Effective?",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27236788",
+            "title": "Is the Consumption of Energy Drinks Associated With Academic Achievement Among College Students?",
+            "pmcid": ""
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "feedback": {
+          "coverage": 0.9,
+          "alignment": 0.85,
+          "redundancy": 0.1
+        },
+        "rationale": "The retrieved documents provide a comprehensive overview of the relationship between caffeine consumption and sleep duration. Several studies directly address the impact of caffeine on sleep duration, such as the study on caffeine intake altering recovery sleep and the ERICA study on Brazilian adolescents. These studies align well with the question, as they explore how caffeine affects sleep duration. However, there is some redundancy in the snippets discussing general sleep issues and caffeine's broader effects, which slightly reduces the overall alignment. The coverage is high as most relevant aspects of the question are addressed, but not all snippets focus specifically on sleep duration reduction.",
+        "selected": [
+          "caffeine",
+          "sleep duration",
+          "total sleep time",
+          "sleep time"
+        ]
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab] OR \"total sleep time\"[tiab] OR \"sleep time\"[tiab])",
+        "articles": [
+          {
+            "pmid": "36870101",
+            "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "34610163",
+            "title": "Sleep quality: An evolutionary concept analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "26899133",
+            "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "24235903",
+            "title": "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed.",
+            "pmcid": "PMC3805807"
+          },
+          {
+            "pmid": "28211649",
+            "title": "Insufficient sleep in adolescents: causes and consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "23853635",
+            "title": "The effect of magnesium supplementation on primary insomnia in elderly: A double-blind placebo-controlled clinical trial.",
+            "pmcid": "PMC3703169"
+          },
+          {
+            "pmid": "35855519",
+            "title": "Sleep and the Young Athlete.",
+            "pmcid": "PMC10293556"
+          },
+          {
+            "pmid": "29422383",
+            "title": "Inadequate sleep and muscle strength: Implications for resistance training.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "30707852",
+            "title": "GABA and l-theanine mixture decreases sleep latency and improves NREM sleep.",
+            "pmcid": "PMC6366437"
+          },
+          {
+            "pmid": "34024173",
+            "title": "Regular Caffeine Intake Delays REM Sleep Promotion and Attenuates Sleep Quality in Healthy Men.",
+            "pmcid": "PMC8276335"
+          },
+          {
+            "pmid": "37767430",
+            "title": "Consumption of energy drinks and their effects on sleep quality among medical students.",
+            "pmcid": "PMC10521823"
+          },
+          {
+            "pmid": "41124973",
+            "title": "Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31202686",
+            "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27236788",
+            "title": "Is the Consumption of Energy Drinks Associated With Academic Achievement Among College Students?",
+            "pmcid": ""
+          },
+          {
+            "pmid": "28892550",
+            "title": "Adolescent Sleepiness: Causes and Consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "29229227",
+            "title": "The importance of the circadian system & sleep for bone health.",
+            "pmcid": "PMC5994176"
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "feedback": {
+          "coverage": 1.0,
+          "alignment": 0.9,
+          "redundancy": 0.2
+        },
+        "rationale": "The retrieved documents provide comprehensive coverage of the question regarding caffeine's impact on sleep duration. The alignment is high as multiple studies directly address the reduction in total sleep time due to caffeine consumption. Redundancy is present but minimal, as several studies repeat similar findings about caffeine's effects on sleep, such as increased sleep latency and decreased sleep efficiency. The selected studies include systematic reviews and meta-analyses, which strengthen the evidence base. However, some articles focus on related but distinct topics, such as sleep quality or the effects of caffeine on recovery sleep, which slightly reduces alignment. Overall, the evidence strongly supports the conclusion that caffeine reduces sleep duration.",
+        "selected": [
+          "caffeine",
+          "sleep duration",
+          "total sleep time",
+          "sleep time"
+        ]
+      }
+    },
+    {
+      "_coarse_filter": [
+        {
+          "pmid": "39458438",
+          "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+          "pmcid": "PMC11510014"
+        },
+        {
+          "pmid": "38029597",
+          "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+          "pmcid": ""
+        },
+        {
+          "pmid": "27377580",
+          "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+          "pmcid": "PMC6230475"
+        },
+        {
+          "pmid": "32057160",
+          "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+          "pmcid": ""
+        }
+      ]
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "39458438",
+        "result": {
+          "pmid": "39458438",
+          "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+          "evidence": "Caffeine intake decreased this recovery TST (-30.2 ± 8.2 min p = 0.02) and the N3 sleep stage duration (-35.6 ± 23.2 min, p < 0.01).",
+          "design": "trial",
+          "direction": "supports",
+          "limitations": "One limitation of our work is that we did not assess performance after the recovery night. Another limitation is the small number of participants used to investigate the link between daily caffeine consumption and sleep characteristics.",
+          "source": "pmc_body",
+          "pmcid": "PMC11510014"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "38029597",
+        "result": {
+          "pmid": "38029597",
+          "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+          "evidence": "This study demonstrated that caffeine consumption does not interfere with sleep duration or screen time.",
+          "design": "observational",
+          "direction": "opposes",
+          "limitations": "The study is observational and based on self-reported data, which may introduce bias. It is also specific to Brazilian adolescents, which may limit generalizability.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "27377580",
+        "result": {
+          "pmid": "27377580",
+          "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+          "evidence": "Despite its benefical effects on sleep deprivation, caffeine may have adverse sleep-related consequences on subsequent nights. These sleep disruptive effects may be broadly classified as insomnia symptoms and abnormalities of sleep disruption. Nocturnal use of caffeine may lead to increased worrying at night and sleeplessness. Other subjective insomnia symptoms demonstrated after caffeine consumption in healthy individuals have included decreased total sleep time, difficulty falling asleep, increased nocturnal awakenings, and daytime sleepiness. Polysomnographic sleep abnormalities seen after caffeine consumption have included increased sleep latency, decreased stages 2 and 4 of non-rapid eye movement sleep, sleep fragmentation with brief arousals from sleep, and decreased sleep duration.",
+          "design": "observational",
+          "direction": "supports",
+          "limitations": "The cross-sectional nature of the study prevents establishing causality. Self-reported sleep symptoms are not validated. Caffeine intake was based on self-reported dietary information, which may introduce recall bias. The study lacks proper psychometric instruments for mood and personality disorders, which may confound results. Missing data due to non-responses could bias estimates. Self-reported sleep duration may not correlate with objective measures.",
+          "source": "pmc_body",
+          "pmcid": "PMC6230475"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "32057160",
+        "result": {
+          "pmid": "32057160",
+          "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+          "evidence": "This study did not detect any effect of daily caffeine intake on sleep duration, implying that habitual use of caffeine in real life may not coincide with laboratory findings.",
+          "design": "observational",
+          "direction": "neutral",
+          "limitations": "The study used self-reported caffeine intake and sleep logs, which may introduce reporting bias. The sample was limited to middle-aged and older adults, which may not generalize to younger populations. The study was observational and cannot establish causality.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_check_sufficiency": false
+    },
+    {
+      "final": {
+        "answer": "Caffeine may reduce sleep duration, but findings are inconsistent and influenced by various factors.",
+        "rationale": "The evidence on caffeine's impact on sleep duration is mixed. Some studies, such as a trial showing reduced total sleep time and N3 sleep stage duration after caffeine intake, suggest a negative effect on sleep. However, an observational study on Brazilian adolescents found no significant impact on sleep duration, though it may be biased due to self-reporting. Another study noted caffeine's potential to cause insomnia symptoms, including decreased total sleep time. In contrast, research on middle-aged and older adults found no effect of caffeine on sleep duration, indicating that habitual use might mitigate its impact. These conflicting findings highlight the complexity of caffeine's effects, which can vary based on age, habitual consumption, and study design.",
+        "citations": [
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "source": "pmc_body",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "38029597",
+            "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+            "source": "abstract",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "source": "pmc_body",
+            "pmcid": "PMC6230475"
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "source": "abstract",
+            "pmcid": ""
+          }
+        ],
+        "summary_of_evidence": "Caffeine consumption has been shown to have varying effects on sleep, with some studies indicating negative impacts while others find no significant association. A trial demonstrated that caffeine intake reduced total sleep time (TST) and the duration of the N3 sleep stage after sleep deprivation, suggesting a detrimental effect on recovery sleep [PMID:39458438]. Conversely, an observational study on Brazilian adolescents found no interference of caffeine with sleep duration or screen time, though the study's reliance on self-reported data may introduce bias [PMID:38029597]. Another observational study highlighted caffeine's potential to cause insomnia symptoms, such as decreased total sleep time, increased sleep latency, and sleep fragmentation, despite its beneficial effects on sleep deprivation [PMID:27377580]. However, research on middle-aged and older adults did not detect any effect of daily caffeine intake on sleep duration, indicating that habitual caffeine use might not align with laboratory findings [PMID:32057160]. These studies collectively underscore the complexity of caffeine's impact on sleep, influenced by factors such as age, habitual use, and study design limitations.",
+        "search_history": [
+          {
+            "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])",
+            "validation": {
+              "translation": "\"caffeine\"[Title/Abstract] AND \"sleep duration\"[Title/Abstract]",
+              "issues": [],
+              "count": "257"
+            },
+            "measured": {
+              "coverage": 1.0,
+              "alignment": 0.76,
+              "redundancy": 0.0,
+              "score": 0.856
+            },
+            "critic": {
+              "feedback": {
+                "coverage": 0.9,
+                "alignment": 0.85,
+                "redundancy": 0.1
+              },
+              "rationale": "The retrieved documents provide a comprehensive overview of the relationship between caffeine consumption and sleep duration. Several studies directly address the impact of caffeine on sleep duration, such as the study on caffeine intake altering recovery sleep and the ERICA study on Brazilian adolescents. These studies align well with the question, as they explore how caffeine affects sleep duration. However, there is some redundancy in the snippets discussing general sleep issues and caffeine's broader effects, which slightly reduces the overall alignment. The coverage is high as most relevant aspects of the question are addressed, but not all snippets focus specifically on sleep duration reduction.",
+              "selected": [
+                "caffeine",
+                "sleep duration",
+                "total sleep time",
+                "sleep time"
+              ]
+            }
+          },
+          {
+            "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab] OR \"total sleep time\"[tiab] OR \"sleep time\"[tiab])",
+            "validation": {
+              "translation": "\"caffeine\"[Title/Abstract] AND (\"sleep duration\"[Title/Abstract] OR \"total sleep time\"[Title/Abstract] OR \"sleep time\"[Title/Abstract])",
+              "issues": [],
+              "count": "371"
+            },
+            "measured": {
+              "coverage": 1.0,
+              "alignment": 0.7,
+              "redundancy": 0.0,
+              "score": 0.8200000000000001
+            },
+            "critic": {
+              "feedback": {
+                "coverage": 1.0,
+                "alignment": 0.9,
+                "redundancy": 0.2
+              },
+              "rationale": "The retrieved documents provide comprehensive coverage of the question regarding caffeine's impact on sleep duration. The alignment is high as multiple studies directly address the reduction in total sleep time due to caffeine consumption. Redundancy is present but minimal, as several studies repeat similar findings about caffeine's effects on sleep, such as increased sleep latency and decreased sleep efficiency. The selected studies include systematic reviews and meta-analyses, which strengthen the evidence base. However, some articles focus on related but distinct topics, such as sleep quality or the effects of caffeine on recovery sleep, which slightly reduces alignment. Overall, the evidence strongly supports the conclusion that caffeine reduces sleep duration.",
+              "selected": [
+                "caffeine",
+                "sleep duration",
+                "total sleep time",
+                "sleep time"
+              ]
+            }
+          }
+        ],
+        "sufficiency": [
+          {
+            "judgment": {
+              "is_sufficient": false,
+              "independent": true,
+              "adequate_quality": false,
+              "contradictions": true,
+              "rationale": "The evidence on whether caffeine reduces sleep duration is mixed and not sufficient to draw a definitive conclusion. There are both supporting and opposing findings from different studies. The trial (PMID:39458438) suggests caffeine reduces sleep duration, but it has limitations such as a small sample size. Observational studies (PMID:38029597 and PMID:32057160) provide conflicting results, with one opposing and the other being neutral. Another observational study (PMID:27377580) supports the idea that caffeine reduces sleep duration but has significant limitations, including reliance on self-reported data and inability to establish causality. The presence of contradictions and methodological limitations across studies indicates that the evidence is not of adequate quality to be considered sufficient."
+            },
+            "stop": false,
+            "size": 4
+          }
+        ],
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])"
+      }
+    }
+  ]
+}

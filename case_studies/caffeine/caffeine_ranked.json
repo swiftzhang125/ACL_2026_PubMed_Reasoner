@@ -1,0 +1,1066 @@
+{
+  "question": "Does caffeine reduce sleep duration?",
+  "events": [
+    {
+      "_generate_initial_query": {
+        "groups": [
+          [
+            "caffeine"
+          ],
+          [
+            "sleep duration",
+            "total sleep time",
+            "sleep time"
+          ]
+        ],
+        "animal_question": false
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])",
+        "articles": [
+          {
+            "pmid": "34610163",
+            "title": "Sleep quality: An evolutionary concept analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "28211649",
+            "title": "Insufficient sleep in adolescents: causes and consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "29422383",
+            "title": "Inadequate sleep and muscle strength: Implications for resistance training.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "37767430",
+            "title": "Consumption of energy drinks and their effects on sleep quality among medical students.",
+            "pmcid": "PMC10521823"
+          },
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "38029597",
+            "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+            "pmcid": ""
+          },
+          {
+            "pmid": "30707852",
+            "title": "GABA and l-theanine mixture decreases sleep latency and improves NREM sleep.",
+            "pmcid": "PMC6366437"
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31202686",
+            "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "42588110",
+            "title": "Beverage-Derived Caffeine Intake, Sleep Duration, and Mental Health Among Korean Adults: A Cross-Sectional Analysis of KNHANES 2021-2024.",
+            "pmcid": "PMC13468444"
+          },
+          {
+            "pmid": "15854855",
+            "title": "Sleep duration and caffeine consumption in a French middle-aged working population.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31386152",
+            "title": "Evening intake of alcohol, caffeine, and nicotine: night-to-night associations with sleep duration and continuity among African Americans in the Jackson Heart Sleep Study.",
+            "pmcid": "PMC6802565"
+          },
+          {
+            "pmid": "34942284",
+            "title": "Associations between sleep duration and Mediterranean diet score in Costa Rican adults.",
+            "pmcid": "PMC8761173"
+          },
+          {
+            "pmid": "31843807",
+            "title": "Nightly sleep duration, fragmentation, and quality and daily risk of migraine.",
+            "pmcid": "PMC7080287"
+          },
+          {
+            "pmid": "28892550",
+            "title": "Adolescent Sleepiness: Causes and Consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "38676282",
+            "title": "Caffeine and Sleep in Preventing Post-spinal Headache: Which One is More Effective?",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27236788",
+            "title": "Is the Consumption of Energy Drinks Associated With Academic Achievement Among College Students?",
+            "pmcid": ""
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "feedback": {
+          "coverage": 0.9,
+          "alignment": 0.85,
+          "redundancy": 0.2
+        },
+        "rationale": "The retrieved articles provide a comprehensive overview of the relationship between caffeine consumption and sleep duration. Several studies directly address the impact of caffeine on sleep duration, such as the study on caffeine intake altering recovery sleep after sleep deprivation and the cross-sectional analysis of caffeine intake and sleep duration among Korean adults. These articles align well with the question by discussing how caffeine can reduce sleep duration or alter sleep patterns. However, there is some redundancy in the articles discussing caffeine's broader effects on sleep quality and related health outcomes, which slightly reduces the overall alignment. The coverage is high as the articles collectively cover various aspects of caffeine's impact on sleep duration, including different populations and methodologies.",
+        "selected": [
+          "caffeine",
+          "sleep duration",
+          "total sleep time",
+          "sleep time"
+        ]
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab] OR \"total sleep time\"[tiab] OR \"sleep time\"[tiab])",
+        "articles": [
+          {
+            "pmid": "36870101",
+            "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "34610163",
+            "title": "Sleep quality: An evolutionary concept analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "26899133",
+            "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "24235903",
+            "title": "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed.",
+            "pmcid": "PMC3805807"
+          },
+          {
+            "pmid": "28211649",
+            "title": "Insufficient sleep in adolescents: causes and consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "23853635",
+            "title": "The effect of magnesium supplementation on primary insomnia in elderly: A double-blind placebo-controlled clinical trial.",
+            "pmcid": "PMC3703169"
+          },
+          {
+            "pmid": "35855519",
+            "title": "Sleep and the Young Athlete.",
+            "pmcid": "PMC10293556"
+          },
+          {
+            "pmid": "29422383",
+            "title": "Inadequate sleep and muscle strength: Implications for resistance training.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "30707852",
+            "title": "GABA and l-theanine mixture decreases sleep latency and improves NREM sleep.",
+            "pmcid": "PMC6366437"
+          },
+          {
+            "pmid": "34024173",
+            "title": "Regular Caffeine Intake Delays REM Sleep Promotion and Attenuates Sleep Quality in Healthy Men.",
+            "pmcid": "PMC8276335"
+          },
+          {
+            "pmid": "37767430",
+            "title": "Consumption of energy drinks and their effects on sleep quality among medical students.",
+            "pmcid": "PMC10521823"
+          },
+          {
+            "pmid": "41124973",
+            "title": "Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31202686",
+            "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27236788",
+            "title": "Is the Consumption of Energy Drinks Associated With Academic Achievement Among College Students?",
+            "pmcid": ""
+          },
+          {
+            "pmid": "28892550",
+            "title": "Adolescent Sleepiness: Causes and Consequences.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "29229227",
+            "title": "The importance of the circadian system & sleep for bone health.",
+            "pmcid": "PMC5994176"
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "feedback": {
+          "coverage": 0.9,
+          "alignment": 0.85,
+          "redundancy": 0.2
+        },
+        "rationale": "The retrieved snippets provide a comprehensive overview of the effects of caffeine on sleep duration, with multiple studies indicating that caffeine consumption can reduce total sleep time and affect sleep quality. The alignment is strong as the snippets directly address the question of whether caffeine reduces sleep duration. However, there is some redundancy as several snippets repeat similar findings about caffeine's impact on sleep latency and total sleep time. The coverage is slightly less than perfect due to the absence of specific details on the mechanisms by which caffeine affects sleep duration in some snippets.",
+        "selected": [
+          "caffeine",
+          "sleep duration",
+          "total sleep time",
+          "sleep time"
+        ]
+      }
+    },
+    {
+      "_coarse_filter": [
+        {
+          "pmid": "39458438",
+          "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+          "pmcid": "PMC11510014"
+        },
+        {
+          "pmid": "42588110",
+          "title": "Beverage-Derived Caffeine Intake, Sleep Duration, and Mental Health Among Korean Adults: A Cross-Sectional Analysis of KNHANES 2021-2024.",
+          "pmcid": "PMC13468444"
+        },
+        {
+          "pmid": "27377580",
+          "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+          "pmcid": "PMC6230475"
+        },
+        {
+          "pmid": "38029597",
+          "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+          "pmcid": ""
+        },
+        {
+          "pmid": "32057160",
+          "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "31386152",
+          "title": "Evening intake of alcohol, caffeine, and nicotine: night-to-night associations with sleep duration and continuity among African Americans in the Jackson Heart Sleep Study.",
+          "pmcid": "PMC6802565"
+        }
+      ]
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "39458438",
+        "result": {
+          "pmid": "39458438",
+          "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+          "evidence": "Caffeine intake decreased this recovery TST (-30.2 ± 8.2 min p = 0.02) and the N3 sleep stage duration (-35.6 ± 23.2 min, p < 0.01).",
+          "design": "trial",
+          "ranking": {
+            "position": 5,
+            "citations": 4,
+            "references": 59,
+            "year": 2024,
+            "pmcid": "PMC11510014",
+            "body_available": true,
+            "bonus": 0.34298012429622227,
+            "score": 0.7001229814390795
+          },
+          "direction": "supports",
+          "limitations": "One limitation of our work is that we did not assess performance after the recovery night. Another limitation is the small number of participants used to investigate the link between daily caffeine consumption and sleep characteristics.",
+          "source": "pmc_body",
+          "pmcid": "PMC11510014"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "42588110",
+        "result": {
+          "pmid": "42588110",
+          "title": "Beverage-Derived Caffeine Intake, Sleep Duration, and Mental Health Among Korean Adults: A Cross-Sectional Analysis of KNHANES 2021-2024.",
+          "evidence": "Higher caffeine intake was associated with progressively increasing odds of short sleep duration (<6 h/day), indicating a clear dose-response relationship (p-overall < 0.001; p-nonlinear < 0.001).",
+          "design": "observational",
+          "ranking": {
+            "position": 12,
+            "citations": 2,
+            "references": 34,
+            "year": 2026,
+            "pmcid": "PMC13468444",
+            "body_available": true,
+            "bonus": 0.3623710861874675,
+            "score": 0.6004663242827055
+          },
+          "direction": "supports",
+          "limitations": "First, because of the cross-sectional nature of this study, causal relationships cannot be established. Reverse causation remains a plausible explanation for the observed associations. Second, caffeine intake was estimated from a single 24 h dietary recall and food composition data and therefore reflects caffeine intake on the recall day rather than habitual caffeine consumption. Third, although we adjusted for a wide range of sociodemographic and lifestyle factors, residual confounding cannot be excluded. Fourth, perceived stress was assessed using a single self-reported question in KNHANES rather than a validated multi-item instrument. Finally, this study evaluated total caffeine intake rather than specific caffeine-containing beverages.",
+          "source": "pmc_body",
+          "pmcid": "PMC13468444"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "27377580",
+        "result": {
+          "pmid": "27377580",
+          "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+          "evidence": "Despite its benefical effects on sleep deprivation, caffeine may have adverse sleep-related consequences on subsequent nights. These sleep disruptive effects may be broadly classified as insomnia symptoms and abnormalities of sleep disruption. Nocturnal use of caffeine may lead to increased worrying at night and sleeplessness. Other subjective insomnia symptoms demonstrated after caffeine consumption in healthy individuals have included decreased total sleep time, difficulty falling asleep, increased nocturnal awakenings, and daytime sleepiness. Polysomnographic sleep abnormalities seen after caffeine consumption have included increased sleep latency, decreased stages 2 and 4 of non-rapid eye movement sleep, sleep fragmentation with brief arousals from sleep, and decreased sleep duration.",
+          "design": "observational",
+          "ranking": {
+            "position": 10,
+            "citations": 39,
+            "references": 48,
+            "year": 2016,
+            "pmcid": "PMC6230475",
+            "body_available": true,
+            "bonus": 0.30975521017289576,
+            "score": 0.5729131049097378
+          },
+          "direction": "supports",
+          "limitations": "The cross-sectional nature of the study prevents us from establishing a cause and effect between the different variables. The self-reported sleep symptoms are not validated, but have been used to assess sleep disorders based on previous published research. Caffeine intake was obtained from in-person interviews on 24-h dietary information of participants to minimize recall bias. The lack of proper psychometric instruments on conditions such as mood disorders and personality disorders entails cautious interpretation of the significant associations.",
+          "source": "pmc_body",
+          "pmcid": "PMC6230475"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "38029597",
+        "result": {
+          "pmid": "38029597",
+          "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+          "evidence": "This study demonstrated that caffeine consumption does not interfere with sleep duration or screen time.",
+          "design": "observational",
+          "ranking": {
+            "position": 6,
+            "citations": 1,
+            "references": null,
+            "year": 2024,
+            "pmcid": "",
+            "body_available": null,
+            "bonus": 0.12872806474752166,
+            "score": 0.462061398080855
+          },
+          "direction": "opposes",
+          "limitations": "The study is observational and based on self-reported data, which may introduce bias. It is also specific to Brazilian adolescents, which may limit generalizability.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "32057160",
+        "result": {
+          "pmid": "32057160",
+          "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+          "evidence": "This study did not detect any effect of daily caffeine intake on sleep duration, implying that habitual use of caffeine in real life may not coincide with laboratory findings.",
+          "design": "observational",
+          "ranking": {
+            "position": 11,
+            "citations": 5,
+            "references": 40,
+            "year": 2020,
+            "pmcid": "",
+            "body_available": null,
+            "bonus": 0.144425892172099,
+            "score": 0.394425892172099
+          },
+          "direction": "neutral",
+          "limitations": "The study used self-reported caffeine intake and sleep logs, which may introduce reporting bias. The sample size was limited to 377 participants, and the study focused on middle-aged and older adults, which may not generalize to younger populations.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_check_sufficiency": false
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "31386152",
+        "result": {
+          "pmid": "31386152",
+          "title": "Evening intake of alcohol, caffeine, and nicotine: night-to-night associations with sleep duration and continuity among African Americans in the Jackson Heart Sleep Study.",
+          "evidence": "Evening caffeine use was not associated with any of the sleep parameters.",
+          "design": "observational",
+          "ranking": {
+            "position": 14,
+            "citations": 23,
+            "references": 35,
+            "year": 2019,
+            "pmcid": "PMC6802565",
+            "body_available": false,
+            "bonus": 0.16466362617387414,
+            "score": 0.38205493052170025
+          },
+          "direction": "neutral",
+          "limitations": "The study population was limited to African American adults, which may not generalize to other populations. The study relied on self-reported caffeine consumption and actigraphy, which may have limitations in accuracy. The study only considered caffeine consumption within 4 hours of bedtime.",
+          "source": "abstract",
+          "pmcid": "PMC6802565"
+        }
+      }
+    },
+    {
+      "_check_sufficiency": false
+    },
+    {
+      "final": {
+        "answer": "Caffeine may reduce sleep duration, but findings are inconsistent.",
+        "rationale": "Several studies indicate that caffeine consumption can decrease total sleep time and is associated with shorter sleep duration and insomnia symptoms. However, some studies report no significant effect of caffeine on sleep duration, suggesting variability in outcomes. These inconsistencies may be due to differences in study design, population, and methods of assessing caffeine intake and sleep parameters.",
+        "citations": [
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "source": "pmc_body",
+            "pmcid": "PMC11510014",
+            "ranking": {
+              "position": 5,
+              "citations": 4,
+              "references": 59,
+              "year": 2024,
+              "pmcid": "PMC11510014",
+              "body_available": true,
+              "bonus": 0.34298012429622227,
+              "score": 0.7001229814390795
+            }
+          },
+          {
+            "pmid": "42588110",
+            "title": "Beverage-Derived Caffeine Intake, Sleep Duration, and Mental Health Among Korean Adults: A Cross-Sectional Analysis of KNHANES 2021-2024.",
+            "source": "pmc_body",
+            "pmcid": "PMC13468444",
+            "ranking": {
+              "position": 12,
+              "citations": 2,
+              "references": 34,
+              "year": 2026,
+              "pmcid": "PMC13468444",
+              "body_available": true,
+              "bonus": 0.3623710861874675,
+              "score": 0.6004663242827055
+            }
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "source": "pmc_body",
+            "pmcid": "PMC6230475",
+            "ranking": {
+              "position": 10,
+              "citations": 39,
+              "references": 48,
+              "year": 2016,
+              "pmcid": "PMC6230475",
+              "body_available": true,
+              "bonus": 0.30975521017289576,
+              "score": 0.5729131049097378
+            }
+          },
+          {
+            "pmid": "38029597",
+            "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+            "source": "abstract",
+            "pmcid": "",
+            "ranking": {
+              "position": 6,
+              "citations": 1,
+              "references": null,
+              "year": 2024,
+              "pmcid": "",
+              "body_available": null,
+              "bonus": 0.12872806474752166,
+              "score": 0.462061398080855
+            }
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "source": "abstract",
+            "pmcid": "",
+            "ranking": {
+              "position": 11,
+              "citations": 5,
+              "references": 40,
+              "year": 2020,
+              "pmcid": "",
+              "body_available": null,
+              "bonus": 0.144425892172099,
+              "score": 0.394425892172099
+            }
+          },
+          {
+            "pmid": "31386152",
+            "title": "Evening intake of alcohol, caffeine, and nicotine: night-to-night associations with sleep duration and continuity among African Americans in the Jackson Heart Sleep Study.",
+            "source": "abstract",
+            "pmcid": "PMC6802565",
+            "ranking": {
+              "position": 14,
+              "citations": 23,
+              "references": 35,
+              "year": 2019,
+              "pmcid": "PMC6802565",
+              "body_available": false,
+              "bonus": 0.16466362617387414,
+              "score": 0.38205493052170025
+            }
+          }
+        ],
+        "summary_of_evidence": "Caffeine intake has been shown to affect sleep in various ways, with several studies highlighting its impact on sleep duration and quality. A trial demonstrated that caffeine consumption decreased total sleep time (TST) and the duration of the N3 sleep stage during recovery sleep after sleep deprivation [PMID:39458438]. Observational studies have also reported associations between higher caffeine intake and shorter sleep duration, with a dose-response relationship indicating increased odds of short sleep duration [PMID:42588110]. Additionally, caffeine consumption has been linked to insomnia symptoms, such as increased sleep latency, decreased non-rapid eye movement sleep stages, and sleep fragmentation [PMID:27377580]. However, some studies have found no significant effect of caffeine on sleep duration, suggesting that habitual caffeine use may not always align with laboratory findings [PMID:32057160; PMID:31386152]. These discrepancies may be attributed to differences in study design, population, and methods of assessing caffeine intake and sleep parameters.",
+        "ranking_weights": {
+          "citation": 0.15,
+          "reference": 0.05,
+          "recency": 0.15,
+          "full_text": 0.15
+        },
+        "search_history": [
+          {
+            "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])",
+            "validation": {
+              "translation": "\"caffeine\"[Title/Abstract] AND \"sleep duration\"[Title/Abstract]",
+              "issues": [],
+              "count": "257"
+            },
+            "measured": {
+              "coverage": 1.0,
+              "alignment": 0.7899999999999999,
+              "redundancy": 0.0,
+              "score": 0.7930381497026723,
+              "metadata": 0.536831520038171,
+              "lexical": 0.8739999999999999
+            },
+            "ranking": [
+              {
+                "pmid": "34610163",
+                "position": 1,
+                "citations": 285,
+                "references": 47,
+                "year": 2022,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.2508933208043802,
+                "score": 0.7508933208043802
+              },
+              {
+                "pmid": "37767430",
+                "position": 4,
+                "citations": 6,
+                "references": 17,
+                "year": 2023,
+                "pmcid": "PMC10521823",
+                "body_available": true,
+                "bonus": 0.3225260347747385,
+                "score": 0.7071414193901231
+              },
+              {
+                "pmid": "39458438",
+                "position": 5,
+                "citations": 4,
+                "references": 59,
+                "year": 2024,
+                "pmcid": "PMC11510014",
+                "body_available": true,
+                "bonus": 0.34298012429622227,
+                "score": 0.7001229814390795
+              },
+              {
+                "pmid": "30707852",
+                "position": 7,
+                "citations": 82,
+                "references": 45,
+                "year": 2019,
+                "pmcid": "PMC6366437",
+                "body_available": true,
+                "bonus": 0.3442587160266626,
+                "score": 0.6567587160266626
+              },
+              {
+                "pmid": "28211649",
+                "position": 2,
+                "citations": 144,
+                "references": null,
+                "year": 2017,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.15112895400008317,
+                "score": 0.6056744085455377
+              },
+              {
+                "pmid": "42588110",
+                "position": 12,
+                "citations": 2,
+                "references": 34,
+                "year": 2026,
+                "pmcid": "PMC13468444",
+                "body_available": true,
+                "bonus": 0.3623710861874675,
+                "score": 0.6004663242827055
+              },
+              {
+                "pmid": "27377580",
+                "position": 10,
+                "citations": 39,
+                "references": 48,
+                "year": 2016,
+                "pmcid": "PMC6230475",
+                "body_available": true,
+                "bonus": 0.30975521017289576,
+                "score": 0.5729131049097378
+              },
+              {
+                "pmid": "29422383",
+                "position": 3,
+                "citations": 49,
+                "references": null,
+                "year": 2018,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.13441775723871996,
+                "score": 0.5510844239053867
+              },
+              {
+                "pmid": "34942284",
+                "position": 15,
+                "citations": 15,
+                "references": 42,
+                "year": 2022,
+                "pmcid": "PMC8761173",
+                "body_available": true,
+                "bonus": 0.33709833194216354,
+                "score": 0.5454316652754969
+              },
+              {
+                "pmid": "38029597",
+                "position": 6,
+                "citations": 1,
+                "references": null,
+                "year": 2024,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.12872806474752166,
+                "score": 0.462061398080855
+              },
+              {
+                "pmid": "37020175",
+                "position": 8,
+                "citations": 2,
+                "references": 50,
+                "year": 2023,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.16541291990818313,
+                "score": 0.45953056696700667
+              },
+              {
+                "pmid": "31202686",
+                "position": 9,
+                "citations": 56,
+                "references": null,
+                "year": 2019,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.14462041277001866,
+                "score": 0.4223981905477965
+              },
+              {
+                "pmid": "32057160",
+                "position": 11,
+                "citations": 5,
+                "references": 40,
+                "year": 2020,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.144425892172099,
+                "score": 0.394425892172099
+              },
+              {
+                "pmid": "31843807",
+                "position": 16,
+                "citations": 44,
+                "references": 37,
+                "year": 2020,
+                "pmcid": "PMC7080287",
+                "body_available": false,
+                "bonus": 0.18734939775263848,
+                "score": 0.3873493977526385
+              },
+              {
+                "pmid": "31386152",
+                "position": 14,
+                "citations": 23,
+                "references": 35,
+                "year": 2019,
+                "pmcid": "PMC6802565",
+                "body_available": false,
+                "bonus": 0.16466362617387414,
+                "score": 0.38205493052170025
+              },
+              {
+                "pmid": "27236788",
+                "position": 19,
+                "citations": 16,
+                "references": 39,
+                "year": 2016,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.13897869313329522,
+                "score": 0.3175501217047238
+              },
+              {
+                "pmid": "38676282",
+                "position": 18,
+                "citations": null,
+                "references": null,
+                "year": 2024,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.11367874248827985,
+                "score": 0.29886392767346504
+              },
+              {
+                "pmid": "28892550",
+                "position": 17,
+                "citations": 16,
+                "references": null,
+                "year": 2017,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.10458973383304132,
+                "score": 0.29689742614073367
+              },
+              {
+                "pmid": "15854855",
+                "position": 13,
+                "citations": 14,
+                "references": null,
+                "year": 2005,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.06695746713581494,
+                "score": 0.2942301944085422
+              }
+            ],
+            "critic": {
+              "feedback": {
+                "coverage": 0.9,
+                "alignment": 0.85,
+                "redundancy": 0.2
+              },
+              "rationale": "The retrieved articles provide a comprehensive overview of the relationship between caffeine consumption and sleep duration. Several studies directly address the impact of caffeine on sleep duration, such as the study on caffeine intake altering recovery sleep after sleep deprivation and the cross-sectional analysis of caffeine intake and sleep duration among Korean adults. These articles align well with the question by discussing how caffeine can reduce sleep duration or alter sleep patterns. However, there is some redundancy in the articles discussing caffeine's broader effects on sleep quality and related health outcomes, which slightly reduces the overall alignment. The coverage is high as the articles collectively cover various aspects of caffeine's impact on sleep duration, including different populations and methodologies.",
+              "selected": [
+                "caffeine",
+                "sleep duration",
+                "total sleep time",
+                "sleep time"
+              ]
+            }
+          },
+          {
+            "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab] OR \"total sleep time\"[tiab] OR \"sleep time\"[tiab])",
+            "validation": {
+              "translation": "\"caffeine\"[Title/Abstract] AND (\"sleep duration\"[Title/Abstract] OR \"total sleep time\"[Title/Abstract] OR \"sleep time\"[Title/Abstract])",
+              "issues": [],
+              "count": "371"
+            },
+            "measured": {
+              "coverage": 1.0,
+              "alignment": 0.7,
+              "redundancy": 0.0,
+              "score": 0.7477016814052787,
+              "metadata": 0.5591565939346255,
+              "lexical": 0.8200000000000001
+            },
+            "ranking": [
+              {
+                "pmid": "34610163",
+                "position": 2,
+                "citations": 285,
+                "references": 47,
+                "year": 2022,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.2508933208043802,
+                "score": 0.7054387753498348
+              },
+              {
+                "pmid": "36870101",
+                "position": 1,
+                "citations": 125,
+                "references": null,
+                "year": 2023,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.20396642736965534,
+                "score": 0.7039664273696553
+              },
+              {
+                "pmid": "23853635",
+                "position": 6,
+                "citations": 84,
+                "references": 58,
+                "year": 2012,
+                "pmcid": "PMC3703169",
+                "body_available": true,
+                "bonus": 0.3121709339504004,
+                "score": 0.6455042672837337
+              },
+              {
+                "pmid": "39458438",
+                "position": 9,
+                "citations": 4,
+                "references": 59,
+                "year": 2024,
+                "pmcid": "PMC11510014",
+                "body_available": true,
+                "bonus": 0.34298012429622227,
+                "score": 0.6207579020740001
+              },
+              {
+                "pmid": "30707852",
+                "position": 10,
+                "citations": 82,
+                "references": 45,
+                "year": 2019,
+                "pmcid": "PMC6366437",
+                "body_available": true,
+                "bonus": 0.3442587160266626,
+                "score": 0.6074166107635046
+              },
+              {
+                "pmid": "34024173",
+                "position": 11,
+                "citations": 21,
+                "references": 53,
+                "year": 2021,
+                "pmcid": "PMC8276335",
+                "body_available": true,
+                "bonus": 0.33532789026431975,
+                "score": 0.5853278902643198
+              },
+              {
+                "pmid": "26899133",
+                "position": 3,
+                "citations": 214,
+                "references": null,
+                "year": 2017,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.1596812394326137,
+                "score": 0.5763479060992804
+              },
+              {
+                "pmid": "37767430",
+                "position": 12,
+                "citations": 6,
+                "references": 17,
+                "year": 2023,
+                "pmcid": "PMC10521823",
+                "body_available": true,
+                "bonus": 0.3225260347747385,
+                "score": 0.5606212728699767
+              },
+              {
+                "pmid": "24235903",
+                "position": 4,
+                "citations": 137,
+                "references": 47,
+                "year": 2013,
+                "pmcid": "PMC3805807",
+                "body_available": false,
+                "bonus": 0.17365965950322265,
+                "score": 0.5582750441186073
+              },
+              {
+                "pmid": "29229227",
+                "position": 18,
+                "citations": 103,
+                "references": 126,
+                "year": 2018,
+                "pmcid": "PMC5994176",
+                "body_available": true,
+                "bonus": 0.3503186232509122,
+                "score": 0.5355038084360974
+              },
+              {
+                "pmid": "35855519",
+                "position": 7,
+                "citations": 12,
+                "references": 102,
+                "year": 2023,
+                "pmcid": "PMC10293556",
+                "body_available": false,
+                "bonus": 0.2046522031271703,
+                "score": 0.5171522031271703
+              },
+              {
+                "pmid": "28211649",
+                "position": 5,
+                "citations": 144,
+                "references": null,
+                "year": 2017,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.15112895400008317,
+                "score": 0.5082718111429403
+              },
+              {
+                "pmid": "27377580",
+                "position": 19,
+                "citations": 39,
+                "references": 48,
+                "year": 2016,
+                "pmcid": "PMC6230475",
+                "body_available": true,
+                "bonus": 0.30975521017289576,
+                "score": 0.48832663874432436
+              },
+              {
+                "pmid": "29422383",
+                "position": 8,
+                "citations": 49,
+                "references": null,
+                "year": 2018,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.13441775723871996,
+                "score": 0.4285354042975435
+              },
+              {
+                "pmid": "41124973",
+                "position": 13,
+                "citations": 6,
+                "references": null,
+                "year": 2025,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.17283137341253219,
+                "score": 0.4001041006852595
+              },
+              {
+                "pmid": "31202686",
+                "position": 14,
+                "citations": 56,
+                "references": null,
+                "year": 2019,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.14462041277001866,
+                "score": 0.36201171711784474
+              },
+              {
+                "pmid": "37020175",
+                "position": 17,
+                "citations": 2,
+                "references": 50,
+                "year": 2023,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.16541291990818313,
+                "score": 0.3577206122158755
+              },
+              {
+                "pmid": "27236788",
+                "position": 15,
+                "citations": 16,
+                "references": 39,
+                "year": 2016,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.13897869313329522,
+                "score": 0.34731202646662857
+              },
+              {
+                "pmid": "28892550",
+                "position": 16,
+                "citations": 16,
+                "references": null,
+                "year": 2017,
+                "pmcid": "",
+                "body_available": null,
+                "bonus": 0.10458973383304132,
+                "score": 0.30458973383304133
+              }
+            ],
+            "critic": {
+              "feedback": {
+                "coverage": 0.9,
+                "alignment": 0.85,
+                "redundancy": 0.2
+              },
+              "rationale": "The retrieved snippets provide a comprehensive overview of the effects of caffeine on sleep duration, with multiple studies indicating that caffeine consumption can reduce total sleep time and affect sleep quality. The alignment is strong as the snippets directly address the question of whether caffeine reduces sleep duration. However, there is some redundancy as several snippets repeat similar findings about caffeine's impact on sleep latency and total sleep time. The coverage is slightly less than perfect due to the absence of specific details on the mechanisms by which caffeine affects sleep duration in some snippets.",
+              "selected": [
+                "caffeine",
+                "sleep duration",
+                "total sleep time",
+                "sleep time"
+              ]
+            }
+          }
+        ],
+        "sufficiency": [
+          {
+            "judgment": {
+              "is_sufficient": true,
+              "independent": true,
+              "adequate_quality": true,
+              "contradictions": true,
+              "rationale": "The evidence on whether caffeine reduces sleep duration is mixed. Two observational studies (PMID:42588110, PMID:27377580) and one trial (PMID:39458438) support the notion that caffeine intake is associated with reduced sleep duration. However, two other observational studies (PMID:38029597, PMID:32057160) found no effect of caffeine on sleep duration. The studies vary in design, population, and limitations, such as self-reported data and cross-sectional designs, which affect causality. Despite the presence of independent studies and adequate methodological quality, the conflicting results suggest that further research is needed to draw a definitive conclusion."
+            },
+            "stop": false,
+            "size": 5
+          },
+          {
+            "judgment": {
+              "is_sufficient": false,
+              "independent": false,
+              "adequate_quality": false,
+              "contradictions": true,
+              "rationale": "The evidence on whether caffeine reduces sleep duration is mixed and not sufficient to draw a definitive conclusion. There are both supporting and opposing findings. Some studies, such as PMID:39458438 and PMID:42588110, suggest that caffeine intake is associated with reduced sleep duration. However, other studies, like PMID:38029597 and PMID:32057160, found no significant effect of caffeine on sleep duration. The studies vary in design, with both trials and observational studies present, but many have limitations such as small sample sizes, reliance on self-reported data, and lack of generalizability. Additionally, the presence of conflicting results and potential biases in the studies further complicate the interpretation. More high-quality, independent research is needed to establish a clear relationship."
+            },
+            "stop": false,
+            "size": 6
+          }
+        ],
+        "query": "(\"caffeine\"[tiab]) AND (\"sleep duration\"[tiab])"
+      }
+    }
+  ]
+}

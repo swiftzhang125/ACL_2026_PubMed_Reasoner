@@ -1,0 +1,508 @@
+{
+  "question": "Does caffeine reduce sleep duration?",
+  "events": [
+    {
+      "_generate_initial_query": {
+        "query": "Caffeine[mesh] Sleep[mesh] Duration",
+        "rationale": "The query uses 'Caffeine' and 'Sleep' as MeSH terms to ensure the search focuses on indexed articles related to these concepts. 'Duration' is included as a general term to capture studies discussing the length of sleep. The terms are connected using AND to ensure all aspects are covered in the search results."
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "Caffeine[mesh] Sleep[mesh] Duration",
+        "articles": [
+          {
+            "pmid": "36870101",
+            "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "39458438",
+            "title": "Caffeine Intake Alters Recovery Sleep after Sleep Deprivation.",
+            "pmcid": "PMC11510014"
+          },
+          {
+            "pmid": "36947466",
+            "title": "Acute Effects of Coffee Consumption on Health among Ambulatory Adults.",
+            "pmcid": "PMC10167887"
+          },
+          {
+            "pmid": "40579619",
+            "title": "Caffeine and Sports Performance: The Conflict between Caffeine Intake to Enhance Performance and Avoiding Caffeine to Ensure Sleep Quality.",
+            "pmcid": "PMC12296924"
+          },
+          {
+            "pmid": "36833216",
+            "title": "Sleep Quality and Duration in Children That Consume Caffeine: Impact of Dose and Genetic Variation in ADORA2A and CYP1A.",
+            "pmcid": "PMC9956387"
+          },
+          {
+            "pmid": "38029597",
+            "title": "Caffeine consumption and association with sleep duration and screen time in Brazilian adolescents (ERICA Study).",
+            "pmcid": ""
+          },
+          {
+            "pmid": "15935196",
+            "title": "Sleep deprivation.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          },
+          {
+            "pmid": "15854855",
+            "title": "Sleep duration and caffeine consumption in a French middle-aged working population.",
+            "pmcid": ""
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Deprivation[mesh] 2010:2023[pdat]",
+        "rationale": "The query includes MeSH terms for 'Caffeine' and 'Sleep' to ensure precise retrieval of articles discussing these topics. 'Sleep Deprivation' is added as it is relevant to the context of caffeine's impact on sleep duration. The date range is set to 2010:2023 to capture recent studies. Logical operators are used correctly, with AND connecting independent terms. The search history is considered to avoid repetition, and the query is refined to improve focus on the question.",
+        "feedback": {
+          "coverage": 0,
+          "coverage_suggestion": "Include terms related to 'sleep duration' specifically to better address the question.",
+          "alignment": 0,
+          "alignment_suggestion": "Focus more on the direct impact of caffeine on sleep duration rather than general sleep or sleep deprivation.",
+          "redundancy": 0,
+          "redundancy_suggestion": "Remove 'Sleep Deprivation' if it does not directly contribute to understanding caffeine's effect on sleep duration."
+        }
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Deprivation[mesh] 2010:2023[pdat]",
+        "articles": [
+          {
+            "pmid": "36870101",
+            "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35575450",
+            "title": "Adenosine, caffeine, and sleep-wake regulation: state of the science and perspectives.",
+            "pmcid": "PMC9541543"
+          },
+          {
+            "pmid": "21531247",
+            "title": "Effects of caffeine on sleep and cognition.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "25157012",
+            "title": "Insufficient sleep in adolescents and young adults: an update on causes and consequences.",
+            "pmcid": "PMC8194472"
+          },
+          {
+            "pmid": "32819191",
+            "title": "A pilot study investigating the impact of a caffeine-nap on alertness during a simulated night shift.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "36914458",
+            "title": "Caffeine: benefits and drawbacks for technical performance.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "34000324",
+            "title": "The effects of caffeinated products on sleep and functioning in the military population: A focused review.",
+            "pmcid": "PMC8487254"
+          },
+          {
+            "pmid": "36987747",
+            "title": "2B-Alert App 2.0: personalized caffeine recommendations for optimal alertness.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "34014758",
+            "title": "Caffeine selectively mitigates cognitive deficits caused by sleep deprivation.",
+            "pmcid": "PMC12884582"
+          },
+          {
+            "pmid": "21756529",
+            "title": "Caffeine withdrawal, sleepiness, and driving performance: what does the research really tell us?",
+            "pmcid": ""
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Initiation and Maintenance Disorders[mesh]",
+        "rationale": "The query focuses on the effect of caffeine on sleep, specifically targeting disorders related to sleep initiation and maintenance, which aligns with the question about sleep duration. The use of MeSH terms ensures specificity and relevance. Logical operators are used correctly, with AND connecting distinct concepts. The search history showed previous attempts with broader terms, so this query narrows the focus to potential sleep disorders caused by caffeine.",
+        "feedback": {
+          "coverage": 0,
+          "coverage_suggestion": "Include terms related to sleep duration or reduction to better capture the concept of reduced sleep.",
+          "alignment": 0,
+          "alignment_suggestion": "Focus more on the reduction of sleep duration rather than general sleep disorders.",
+          "redundancy": 0,
+          "redundancy_suggestion": "Avoid overlapping terms by ensuring each term adds unique value to the query."
+        }
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Initiation and Maintenance Disorders[mesh]",
+        "articles": [
+          {
+            "pmid": "26899133",
+            "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35458223",
+            "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+            "pmcid": "PMC9029267"
+          },
+          {
+            "pmid": "28879806",
+            "title": "Distinct sensitivity to caffeine-induced insomnia related to age.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "16996309",
+            "title": "Stress-related sleep disturbance and polysomnographic response to caffeine.",
+            "pmcid": "PMC2535762"
+          },
+          {
+            "pmid": "30068876",
+            "title": "Romaine Lettuce/Skullcap Mixture Improves Sleep Behavior in Vertebrate Models.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35010906",
+            "title": "Too Jittery to Sleep? Temporal Associations of Actigraphic Sleep and Caffeine in Adolescents.",
+            "pmcid": "PMC8746933"
+          },
+          {
+            "pmid": "25159862",
+            "title": "Hypnotic effects of a novel anti-insomnia formula on Drosophila insomnia model.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "22875878",
+            "title": "Chronic headaches and insomnia: working toward a biobehavioral model.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "41162163",
+            "title": "Effects of Eisenia bicyclis Extract on Sleep Promotion in a Caffeine-Induced Insomnia Models.",
+            "pmcid": "PMC12603370"
+          }
+        ]
+      }
+    },
+    {
+      "_self_critic_refine": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Initiation and Maintenance Disorders[mesh] 2010:2023[pdat]",
+        "rationale": "The query uses MeSH terms for 'Caffeine' and 'Sleep' to ensure precise retrieval of articles related to these topics. 'Sleep Initiation and Maintenance Disorders' is included to capture studies on sleep duration and disturbances. The date range 2010:2023[pdat] is used to focus on recent studies. Logical operators are used correctly, with AND connecting independent terms. The query avoids redundancy by not repeating terms from previous searches.",
+        "feedback": {
+          "coverage": 0,
+          "coverage_suggestion": "Include terms related to 'sleep duration' specifically, as the current query does not directly address this aspect.",
+          "alignment": 0,
+          "alignment_suggestion": "Focus more on the specific question of caffeine's effect on sleep duration rather than general sleep disorders.",
+          "redundancy": 0,
+          "redundancy_suggestion": "Remove 'Sleep Initiation and Maintenance Disorders' if it does not directly relate to sleep duration, and ensure all terms are necessary for the specific question."
+        }
+      }
+    },
+    {
+      "search_and_fetch": {
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Initiation and Maintenance Disorders[mesh] 2010:2023[pdat]",
+        "articles": [
+          {
+            "pmid": "26899133",
+            "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35458223",
+            "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+            "pmcid": "PMC9029267"
+          },
+          {
+            "pmid": "28879806",
+            "title": "Distinct sensitivity to caffeine-induced insomnia related to age.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "30068876",
+            "title": "Romaine Lettuce/Skullcap Mixture Improves Sleep Behavior in Vertebrate Models.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "25159862",
+            "title": "Hypnotic effects of a novel anti-insomnia formula on Drosophila insomnia model.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "22875878",
+            "title": "Chronic headaches and insomnia: working toward a biobehavioral model.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "28864241",
+            "title": "Theacrine: A purine alkaloid from Camellia assamica var. kucha with a hypnotic property via the adenosine system.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31051199",
+            "title": "Caffeine and neuropsychiatric symptoms in patients with dementia: A systematic review.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35010906",
+            "title": "Too Jittery to Sleep? Temporal Associations of Actigraphic Sleep and Caffeine in Adolescents.",
+            "pmcid": "PMC8746933"
+          },
+          {
+            "pmid": "37020175",
+            "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "36014779",
+            "title": "The Impact of Dietary Factors on the Sleep of Athletically Trained Populations: A Systematic Review.",
+            "pmcid": "PMC9414564"
+          },
+          {
+            "pmid": "32057160",
+            "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "26888471",
+            "title": "Energy drink consumption, health complaints and late bedtime among young adolescents.",
+            "pmcid": ""
+          },
+          {
+            "pmid": "27377580",
+            "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+            "pmcid": "PMC6230475"
+          },
+          {
+            "pmid": "32235502",
+            "title": "Motivations Influencing Caffeine Consumption Behaviors among College Students in Korea: Associations with Sleep Quality.",
+            "pmcid": "PMC7231156"
+          },
+          {
+            "pmid": "29682839",
+            "title": "Investigating genetic correlations and causal effects between caffeine consumption and sleep behaviours.",
+            "pmcid": "PMC6175249"
+          },
+          {
+            "pmid": "33805468",
+            "title": "Fermented Gamma Aminobutyric Acid Improves Sleep Behaviors in Fruit Flies and Rodent Models.",
+            "pmcid": "PMC8036604"
+          },
+          {
+            "pmid": "35682214",
+            "title": "The Positive Effects of Poria cocos Extract on Quality of Sleep in Insomnia Rat Models.",
+            "pmcid": "PMC9180690"
+          },
+          {
+            "pmid": "34000324",
+            "title": "The effects of caffeinated products on sleep and functioning in the military population: A focused review.",
+            "pmcid": "PMC8487254"
+          },
+          {
+            "pmid": "32374052",
+            "title": "The effect of caffeine abstinence on sleep among habitual caffeine users with poor sleep.",
+            "pmcid": ""
+          }
+        ]
+      }
+    },
+    {
+      "_coarse_filter": [
+        {
+          "pmid": "26899133",
+          "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "35458223",
+          "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+          "pmcid": "PMC9029267"
+        },
+        {
+          "pmid": "28879806",
+          "title": "Distinct sensitivity to caffeine-induced insomnia related to age.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "25159862",
+          "title": "Hypnotic effects of a novel anti-insomnia formula on Drosophila insomnia model.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "31051199",
+          "title": "Caffeine and neuropsychiatric symptoms in patients with dementia: A systematic review.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "35010906",
+          "title": "Too Jittery to Sleep? Temporal Associations of Actigraphic Sleep and Caffeine in Adolescents.",
+          "pmcid": "PMC8746933"
+        },
+        {
+          "pmid": "37020175",
+          "title": "Caffeine consumption and sleep in a submarine environment: An observational study.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "32057160",
+          "title": "The dynamic relationship between daily caffeine intake and sleep duration in middle-aged and older adults.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "26888471",
+          "title": "Energy drink consumption, health complaints and late bedtime among young adolescents.",
+          "pmcid": ""
+        },
+        {
+          "pmid": "27377580",
+          "title": "Caffeine consumption, insomnia, and sleep duration: Results from a nationally representative sample.",
+          "pmcid": "PMC6230475"
+        },
+        {
+          "pmid": "32235502",
+          "title": "Motivations Influencing Caffeine Consumption Behaviors among College Students in Korea: Associations with Sleep Quality.",
+          "pmcid": "PMC7231156"
+        },
+        {
+          "pmid": "29682839",
+          "title": "Investigating genetic correlations and causal effects between caffeine consumption and sleep behaviours.",
+          "pmcid": "PMC6175249"
+        },
+        {
+          "pmid": "34000324",
+          "title": "The effects of caffeinated products on sleep and functioning in the military population: A focused review.",
+          "pmcid": "PMC8487254"
+        },
+        {
+          "pmid": "32374052",
+          "title": "The effect of caffeine abstinence on sleep among habitual caffeine users with poor sleep.",
+          "pmcid": ""
+        }
+      ]
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "26899133",
+        "result": {
+          "pmid": "26899133",
+          "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+          "evidence": "Caffeine typically prolonged sleep latency, reduced total sleep time and sleep efficiency, and worsened perceived sleep quality.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "35458223",
+        "result": {
+          "pmid": "35458223",
+          "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+          "evidence": "Caffeine intake was associated with poorer subjective sleep quality (p < 0.001).",
+          "source": "pmc_body",
+          "pmcid": "PMC9029267"
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "28879806",
+        "result": {
+          "pmid": "28879806",
+          "title": "Distinct sensitivity to caffeine-induced insomnia related to age.",
+          "evidence": "In our sample, 3620 (17.0%) men and 9920 (18.3%) women reported insomnia due to caffeine intake. Caffeine-induced insomnia increased with aging in both men and women. Also, individuals with caffeine-induced insomnia reported poorer sleep quality, higher latency to fall asleep and a higher proportion of psychiatric diagnoses and daily use of hypnotic drugs.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "25159862",
+        "result": {
+          "pmid": "25159862",
+          "title": "Hypnotic effects of a novel anti-insomnia formula on Drosophila insomnia model.",
+          "evidence": "AIF at the dosage of 50 mg/mL, effectively attenuated caffeine-induced wakefulness (P<0.01) in wild-type Canton-S flies as indicated by the reduction of the sleep bouts, night time activities and increase of the amount of night time sleep.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_extract_evidence": {
+        "pmid": "31051199",
+        "result": {
+          "pmid": "31051199",
+          "title": "Caffeine and neuropsychiatric symptoms in patients with dementia: A systematic review.",
+          "evidence": "Of the seven studies eligible for this review, four reported on sleeping difficulties... both caffeine consumption and eliminating caffeine improved sleep.",
+          "source": "abstract",
+          "pmcid": ""
+        }
+      }
+    },
+    {
+      "_check_sufficiency": true
+    },
+    {
+      "final": {
+        "answer": "Yes, caffeine reduces sleep duration.",
+        "rationale": "The provided sources consistently indicate that caffeine consumption is associated with negative impacts on sleep, including reduced total sleep time. Specifically, caffeine is linked to prolonged sleep latency, decreased sleep efficiency, and poorer perceived sleep quality, all of which contribute to reduced sleep duration [PMID:26899133; PMID:35458223]. Additionally, a significant portion of individuals report insomnia attributed to caffeine intake, further supporting the conclusion that caffeine reduces sleep duration [PMID:28879806].",
+        "citations": [
+          {
+            "pmid": "26899133",
+            "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+            "source": "abstract",
+            "pmcid": ""
+          },
+          {
+            "pmid": "35458223",
+            "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+            "source": "pmc_body",
+            "pmcid": "PMC9029267"
+          },
+          {
+            "pmid": "28879806",
+            "title": "Distinct sensitivity to caffeine-induced insomnia related to age.",
+            "source": "abstract",
+            "pmcid": ""
+          },
+          {
+            "pmid": "25159862",
+            "title": "Hypnotic effects of a novel anti-insomnia formula on Drosophila insomnia model.",
+            "source": "abstract",
+            "pmcid": ""
+          },
+          {
+            "pmid": "31051199",
+            "title": "Caffeine and neuropsychiatric symptoms in patients with dementia: A systematic review.",
+            "source": "abstract",
+            "pmcid": ""
+          }
+        ],
+        "summary_of_evidence": "Caffeine consumption is consistently associated with negative impacts on sleep, including prolonged sleep latency, reduced total sleep time, and decreased sleep efficiency, leading to poorer perceived sleep quality [PMID:26899133; PMID:35458223]. In a study sample, a significant portion of both men (17.0%) and women (18.3%) reported insomnia attributed to caffeine intake, with these effects exacerbating with age. Those experiencing caffeine-induced insomnia also reported poorer sleep quality, increased latency to fall asleep, and a higher incidence of psychiatric diagnoses and daily use of hypnotic drugs [PMID:28879806]. Interestingly, a compound known as AIF at a dosage of 50 mg/mL was found to effectively mitigate caffeine-induced wakefulness in a study on flies, suggesting potential avenues for counteracting caffeine's sleep-disrupting effects [PMID:25159862]. Furthermore, a review of seven studies indicated that both caffeine consumption and its elimination can influence sleep, highlighting the complex relationship between caffeine and sleep quality [PMID:31051199].",
+        "query": "Caffeine[mesh] Sleep[mesh] Sleep Initiation and Maintenance Disorders[mesh] 2010:2023[pdat]"
+      }
+    }
+  ]
+}
